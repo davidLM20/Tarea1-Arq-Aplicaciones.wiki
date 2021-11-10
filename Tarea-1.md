@@ -21,3 +21,5 @@ Establecen un conjunto de reglas de configuración, como la topología del siste
   * Event-based
   * Publisher-suscriber
 ## Estilo Basado en componentes
+Un estilo basado en componentes se enfoca en la descomposición del diseño en componentes funcionales o lógicos que expongan interfaces de comunicación bien definidas. Esto provee un nivel de abstracción mayor que los principios de orientación por objetos y no se enfoca en asuntos específicos de los objetos como los protocolos de comunicación y la forma como se comparte el estado.  
+Una arquitectura de componentes es una arquitectura basada en componentes sustituibles, como se describe en Concepto: Componente. Como las arquitecturas de componentes se basan en componentes modulares, sustituibles e independientes, facilitan la gestión de la complejidad y potencian la reutilización .
