@@ -39,3 +39,8 @@ Las arquitecturas de microservicios hacen que las aplicaciones sean más fácile
 ### Características 
 * Autónomos: Cada servicio componente en una arquitectura de microservicios se puede desarrollar, implementar, operar y escalar sin afectar el funcionamiento de otros servicios. Los servicios no necesitan compartir ninguno de sus códigos o implementaciones con otros servicios. 
 * Especializados: Cada servicio está diseñado para un conjunto de capacidades y se enfoca en resolver un problema específico. Si los desarrolladores aportan más código a un servicio a lo largo del tiempo y el servicio se vuelve complejo, se puede dividir en servicios más pequeños.
+## Fuentes
+* https://www.redhat.com/es/topics/cloud-native-apps/what-is-service-oriented-architecture
+* https://aws.amazon.com/es/microservices/
+* https://cgrw01.cgr.go.cr/rup/RUP.es/SmallProjects/core.base_rup/guidances/supportingmaterials/use_component_architectures_CBC2F6B5.html
+* http://blog.osoft.es/index.php/2016/03/24/estilos-y-patrones-de-arquitecturas-de-software/
